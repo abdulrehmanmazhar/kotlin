@@ -1,0 +1,37 @@
+# ===== Gradle =====
+.gradle/
+build/
+out/
+
+# Gradle wrapper (keep these in repo)
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# ===== IntelliJ / IDE =====
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code (optional minimal ignore)
+.vscode/
+
+# ===== Kotlin / JVM =====
+*.class
+*.log
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Java / Kotlin artifacts =====
+*.jar
+*.war
+*.ear
+
+# ===== Kotlin metadata (rare but safe) =====
+.kotlin/
+
+# ===== Temporary files =====
+*.tmp
+*.swp
